@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Access Terminal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="matrix"></canvas>
+  <div class="wrap">
+    <div class="terminal-card">
+      <h1>ACCESS TERMINAL</h1>
+
+      <!-- Target Account -->
+      <div class="field">
+        <input id="targetAccount" type="text" placeholder="Target Account" autocomplete="off" />
+      </div>
+
+      <!-- Message From -->
+      <div class="field">
+        <input id="messageFrom" type="text" placeholder="Subject" autocomplete="off" />
+      </div>
+
+      <!-- Message -->
+      <div class="field">
+        <input id="message" type="text" placeholder="Message" autocomplete="off" />
+      </div>
+
+      <button class="login-btn" id="executeBtn">EXECUTE</button>
+
+      <div class="output" id="output" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
